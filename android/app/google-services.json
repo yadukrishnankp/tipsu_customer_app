@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "658032600343",
+    "project_id": "tipsuapp-48439",
+    "storage_bucket": "tipsuapp-48439.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:658032600343:android:9dfc729a9922ab3eaec352",
+        "android_client_info": {
+          "package_name": "com.tipsuinc.tipsu"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "658032600343-4g9tfs3ndev32g5v69r8aimlt3vlcih0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tipsuinc.tipsu",
+            "certificate_hash": "5d4112e347275509cce089e5558d704d36cf8fb0"
+          }
+        },
+        {
+          "client_id": "658032600343-i1luobppcv84kmdha74l76hep9koo5vd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9y_Osi-3OK9-CkLmREdODwJs_Pqn6x3g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "658032600343-i1luobppcv84kmdha74l76hep9koo5vd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "658032600343-pkheipn8iia2b0acvdpmcn4isbr58hep.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.tipsuUserApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
